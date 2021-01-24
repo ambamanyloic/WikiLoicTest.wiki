@@ -18,6 +18,8 @@
 
   This is the 2nd test for commit
 
+  This is the 3rd test for commit
+
 </p>
 
 </body>
